@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Single Product</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assest/styles.css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./assest/styles/bootstrap.min.css">
+  <link rel="stylesheet" href="./assest/styles/style.css">
+</head>
+<body>
+      <nav class="navbar navbar-light bg-white  my-2 position-sticky top-0 m-0 p-0 ">
+        <div class=" d-flex justify-content-between align-items-center pe-5   gap-5 mb-5   ">
+            <span class="navbar-brand fw-bold fs-1 text-info pe-5 ps-5">TechShop</span>
+            <div class="d-flex justify-content-center align-items-center gap-4 pe-5">
+                <a class="text-decoration-none fs-3 text-dark" href="#">Home</a>
+                <a class="text-decoration-none fs-3 text-dark" href="#">Shop</a>
+                <a class="text-decoration-none fs-3 text-dark" href="#">Categories</a>
+                <a class="text-decoration-none fs-3 text-dark" href="#">Deals</a>
+                <a class="text-decoration-none fs-3 text-dark" href="#">About</a>
+                <a class="text-decoration-none fs-3 text-dark" href="#">Contact</a>
+            </div>
+             <div class="header-icons d-flex gap-4 pe-5 ps-5">
+                <div class="header-icon">
+                    <i class="fas fa-search fa-xl"></i>
+                </div>
+                <div class="header-icon">
+                    <i class="far fa-user fa-xl"></i>
+                </div>
+                <div class="header-icon">
+                    <i class="far fa-heart fa-xl"></i>
+                </div>
+                <div class="header-icon cart-icon" style="position: relative;">
+                    <i class="fas fa-shopping-cart fa-xl"style="cursor:pointer"></i>
+                    <span id="cartCount" class="position-absolute bg-gradient" style=" top: -17px; right: -7px; ">2</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+  <div class="container my-5 ">
+    <div id="productDetails"></div>
+  </div>
+
+  <script src="./assest/js/single-product.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assest/styles/bootstrap.min.css">
+    <link rel="stylesheet" href="./assest/styles/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-light bg-secondary-subtle px-4 my-2 position-sticky top-0 p-3">
+        <div class="container">
+            <span class="navbar-brand fw-bold fs-2">My Store</span>
+            <div  style="position: relative;">
+                <img src="./assest/images/svg/cart.svg" width="58px" style="cursor:pointer">
+                <span id="cartCount" class="position-absolute bg-danger" style=" top: -10px; right: 10px;"> 0 </span>
+            </div>
+        </div>
+    </nav>
+    <section class=" sec2 container-sm container container-xxl my-5">
+        <div class=" d-flex justify-content-start gap-1  my-5 ">
+            <h1 class="fw-bold" style="border-bottom: 5px solid black;">Our</h1>
+            <h1 class="fw-bold "> Products</h1>
+        </div>
+        <div class="container my-4">
+            <div class="mb-3 d-flex gap-2">
+                <input id="searchInput" class="form-control h-25 w-50" placeholder="Search by name">
+                <button onclick="searchProducts()" class="btn btn-success form-control w-25 h-50  mb-4">Search</button>
+            </div>
+
+            <div class="row mb-3 ">
+                <div class="col">
+                    <input id="minPrice" type="number" class="form-control w-75" placeholder="Min price">
+                </div>
+                <div class="col">
+                    <input id="maxPrice" type="number" class="form-control w-75" placeholder="Max price">
+                </div>
+                <div class="col">
+                    <button onclick="filterByPrice()" class="btn btn-primary w-75">Filter</button>
+
+                </div>
+            </div>
+            <!-- Offer Countdown Timer -->
+<div class="offer-timer text-center mb-4 p-3">
+    <h5 class="text-white">Limited Time Offer! Sale Ends In:</h5>
+
+    <div class="d-flex justify-content-center gap-3 mt-3">
+        <div class="time-box">
+            <span id="hours">07</span>
+            <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">23</span>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">45</span>
+            <small>SECONDS</small>
+        </div>
+    </div>
+
+    <p class="text-white mt-2">Don't Miss Out!</p>
+</div>
+
+            <div class="products-container d-flex flex-wrap gap-2 ">
+            </div>
+    </section>
+    <script src="./assest/js/bootstrap.min.js"></script>
+    <script src="./assest/js/script.js"></script>
+
+</body>
+
+</html>
